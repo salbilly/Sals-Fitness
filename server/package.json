@@ -4,8 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "tsx watch src/index.ts"
-  },
+  "dev": "tsx watch src/index.ts",
+  "test": "tsx --test src/booking.test.ts"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",

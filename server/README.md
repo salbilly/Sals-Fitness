@@ -58,6 +58,17 @@ You need Node.js and PostgreSQL.
 
 ## Next steps
 
-- Automated tests for booking
+
 - Live demo
 - Friends
+## Test
+
+With the server running, open a second terminal:
+
+```bash
+cd server
+npm test
+```
+
+Ten users try to book the last spot at the same time, and the test checks that
+only one succeeds.
