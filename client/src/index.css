@@ -208,3 +208,8 @@ button.undo {
 button.undo:hover {
   background: var(--line);
 }
+hr {
+  margin: 28px 0;
+  border: 0;
+  border-top: 2px solid var(--line);
+}
